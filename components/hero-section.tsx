@@ -22,10 +22,11 @@ export function HeroSection() {
     setError("")
 
     try {
-      // Replace YOUR_GOOGLE_FORM_ID with your actual Google Form ID
-      // Replace YOUR_EMAIL_FIELD_ID with the actual field ID from your Google Form
-      const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/formResponse"
-      const EMAIL_FIELD_ID = "entry.YOUR_EMAIL_FIELD_ID" // This will be something like "entry.123456789"
+      const GOOGLE_FORM_URL =
+        "https://docs.google.com/forms/d/e/1FAIpQLSeT2TOpqwvf_5MDi_nBh6Du4DqJnKbN0HuYa9D_pJ9h1aPixQ/formResponse"
+      // Note: You'll need to inspect your form to get the exact field ID for the email field
+      // It will be something like "entry.123456789" - check the form's HTML source
+      const EMAIL_FIELD_ID = "entry.123456789" // Replace with your actual email field ID
 
       const formData = new FormData()
       formData.append(EMAIL_FIELD_ID, email)
