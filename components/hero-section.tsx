@@ -24,10 +24,15 @@ export function HeroSection() {
     try {
       const GOOGLE_FORM_URL =
         "https://docs.google.com/forms/d/e/1FAIpQLSeT2TOpqwvf_5MDi_nBh6Du4DqJnKbN0HuYa9D_pJ9h1aPixQ/formResponse"
-      const EMAIL_FIELD_ID = "email" // Updated with the actual email field ID from your Google Form
+
+      const EMAIL_FIELD_NAME = "emailAddress" // This matches your form's field name
+
+      console.log("[v0] Submitting email:", email)
+      console.log("[v0] Form URL:", GOOGLE_FORM_URL)
+      console.log("[v0] Field name:", EMAIL_FIELD_NAME)
 
       const formData = new FormData()
-      formData.append(EMAIL_FIELD_ID, email)
+      formData.append(EMAIL_FIELD_NAME, email)
 
       // Submit to Google Forms
       await fetch(GOOGLE_FORM_URL, {
@@ -35,6 +40,8 @@ export function HeroSection() {
         body: formData,
         mode: "no-cors", // Required for Google Forms
       })
+
+      console.log("[v0] Form submitted successfully")
 
       // Since we use no-cors, we can't check the response, so we assume success
       setIsSubmitted(true)
