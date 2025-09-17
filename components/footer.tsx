@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 
 export function Footer() {
   return (
@@ -8,7 +8,7 @@ export function Footer() {
           <div>
             <h3 className="font-[family-name:var(--font-playfair)] text-2xl font-bold mb-4">Destination Whisky</h3>
             <p className="opacity-90 leading-relaxed">
-              Discover exceptional whisky distilleries, bars, events and festivals, and products in Asia Pacific. 
+              Discover exceptional whisky distilleries, bars, events and festivals, and products in Asia Pacific.
             </p>
           </div>
 
@@ -19,7 +19,7 @@ export function Footer() {
                 <Mail className="w-4 h-4" />
                 <span>whiskylistguy@gmail.com</span>
               </div>
-              
+
               <div className="flex items-center gap-3">
                 <MapPin className="w-4 h-4" />
                 <span>Sydney / Tokyo </span>
@@ -28,9 +28,27 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4">Follow the Whisky Journey</h4>
+            <h4 className="font-semibold mb-4">Follow the Whisky Destination Journey</h4>
             <p className="opacity-90 leading-relaxed">
-              Stay connected for updates on new arrivals, tasting notes, and exclusive events for our community.
+              Stay connected for updates on our launch, industry notes, and exclusive events for our community - Follow{" "}
+              <a
+                href="https://www.instagram.com/whiskylistguy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-400 hover:text-cyan-300 underline transition-colors"
+              >
+                @WhiskyListGuy
+              </a>{" "}
+              on Instagram and Subscribe to{" "}
+              <a
+                href="https://www.youtube.com/@WhiskyListGuy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                @WhiskyListGuy YouTube Channel
+              </a>
+              .
             </p>
           </div>
         </div>
